@@ -8,10 +8,10 @@
     "lib"
   ],
   "license": "MIT",
-  "homepage": "https://github.com/Sor85/koishi-plugin-chatluna-pansou",
+  "homepage": "https://github.com/sor85-koishi-plugins/koishi-plugin-chatluna-pansou",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Sor85/koishi-plugin-chatluna-pansou.git"
+    "url": "https://github.com/sor85-koishi-plugins/koishi-plugin-chatluna-pansou.git"
   },
   "scripts": {
     "build": "tsup",
